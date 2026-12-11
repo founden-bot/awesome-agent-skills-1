@@ -486,6 +486,9 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [firecrawl/firecrawl-competitive-intel](https://github.com/firecrawl/skills/tree/main/skills/workflows/firecrawl-competitive-intel) - Track competitor pricing, features, and changelogs
 - [firecrawl/skills](https://github.com/firecrawl/skills) - Full collection: core, workflow, and build skills for Firecrawl
 
+#### Skills by Suprsonic
+- [founden-bot/suprsonic-skills](https://github.com/founden-bot/suprsonic-skills) - Unified Agent Skill and remote MCP server (`https://suprsonic.ai/v1/mcp`) for Google SERP/Maps search, clean Markdown web scraping, email verification, and company enrichment with one API key (product-embedded use).
+
 <details>
 <summary><strong>Skills by Microsoft</strong></summary>
 
